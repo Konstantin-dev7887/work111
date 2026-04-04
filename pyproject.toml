@@ -1,14 +1,26 @@
-[tool.poetry]
-name = "course-work-1"
-version = "0.1.0"
-description = ""
-authors = ["Aleksey40000 <alekseyfilippov9392@gmail.com>"]
-readme = "README.md"
+#### Шаг 1.4: Настройка `pyproject.toml`
 
-[tool.poetry.dependencies]
-python = "^3.13"
+# **Код для файла `pyproject.tomл`**:
+[tool.black]
+line-length = 88
+target-version = ['py313']
+include = '\.pyi?$'
 
+[tool.isort]
+profile = "black"
+line_length = 88
+multi_line_output = 3
+include_trailing_comma = true
 
-[build-system]
-requires = ["poetry-core"]
-build-backend = "poetry.core.masonry.api"
+[tool.mypy]
+python_version = "3.13"
+warn_return_any = true
+warn_unused_configs = true
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+addopts = "--cov --cov-report=term-missing --cov-fail-under=80"
+testpaths = [
+    "tests",
+]
+

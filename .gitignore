@@ -1,3 +1,17 @@
+# IDE
+.idea/
+*.iml
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environment
+venv/
+env/
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
